@@ -20,14 +20,14 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 class TestEnclosureBullshitTunnel(unittest.TestCase):
     """Verify deterministic hypothesis outcomes and repository hygiene."""
 
-    def test_01_all_six_hypotheses_pass_and_reproduce(self) -> None:
-        """Confirm H1-H6 pass and reproduce identically under fixed seed."""
+    def test_01_all_seven_hypotheses_pass_and_reproduce(self) -> None:
+        """Confirm H1-H7 pass and reproduce identically under fixed seed."""
         r1 = run_all_hypotheses(seed=20261220)
         r2 = run_all_hypotheses(seed=20261220)
         self.assertEqual(r1, r2)
         self.assertTrue(r1["summary"]["all_passed"])
-        self.assertEqual(r1["summary"]["total_hypotheses"], 6)
-        self.assertEqual(r1["summary"]["passed"], 6)
+        self.assertEqual(r1["summary"]["total_hypotheses"], 7)
+        self.assertEqual(r1["summary"]["passed"], 7)
         self.assertFalse(r1["certifies_zero_unknowns"])
 
     def test_02_negative_control_present_and_passing(self) -> None:

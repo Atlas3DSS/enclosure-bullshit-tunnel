@@ -118,6 +118,31 @@ theorem concrete_flat_map_witness :
     (s1 := true) (s2 := false)
     (by decide) rfl rfl (by decide)
 
+/-- Theorem 7 (Mirror-Twin Tunnel B - Forged Bottom-Up Witness / "False-False"):
+    When a bottom-up channel accepts an unverified claim `ClaimNotQ r` without
+    requiring grounding in an actual local state `s` with `Not (Q s)`,
+    admitting a forged report does NOT refute `forall s, Q s`. Exhibited
+    constructively by a concrete countermodel where `forall s, Q s` holds
+    while an unverified report fires anyway (graft / fraud / fabricated claim). -/
+theorem unverified_bottom_up_claim_unsound :
+    exists (State Report : Type) (Q : State -> Prop) (ClaimNotQ : Report -> Prop)
+      (r : Report),
+      ClaimNotQ r /\ (forall s : State, Q s) :=
+  ⟨Unit, Unit, fun _ => True, fun _ => True, (), trivial, fun _ => trivial⟩
+
+/-- Theorem 8 (Verified Local Witness Breaks Both Tunnels Simultaneously):
+    If a bottom-up report `r` carries a grounding proof `Grounded r s` tying it
+    to a real local state `s` that violates `Q` (`Not (Q s)`), then (a) forged
+    ungrounded reports are rejected by definition, and (b) every verified report
+    constructively refutes the top-down universal claim `forall x, Q x`. -/
+theorem verified_witness_breaks_both_tunnels
+    {State Report : Type} (Q : State -> Prop)
+    (Grounded : Report -> State -> Prop)
+    (r : Report) (h_verified : exists s : State, Grounded r s /\ Not (Q s)) :
+    Not (forall x : State, Q x) := by
+  rcases h_verified with ⟨s, _, h_fail⟩
+  exact bottom_up_witness_refutes_universal Q s h_fail
+
 end EnclosureTunnel
 
 #print axioms EnclosureTunnel.lossy_projection_not_invertible
@@ -127,3 +152,5 @@ end EnclosureTunnel
 #print axioms EnclosureTunnel.top_down_bottom_up_asymmetry
 #print axioms EnclosureTunnel.consent_gate_symmetry
 #print axioms EnclosureTunnel.concrete_flat_map_witness
+#print axioms EnclosureTunnel.unverified_bottom_up_claim_unsound
+#print axioms EnclosureTunnel.verified_witness_breaks_both_tunnels

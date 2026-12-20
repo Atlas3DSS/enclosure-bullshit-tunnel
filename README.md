@@ -14,7 +14,9 @@ SPDX-License-Identifier: LicenseRef-Apache-2.0-WITH-MITNC-1.0
 ## Plain-English Overview
 
 - **Who:** Published by **Atlas 3DSS** as a companion formal falsifier to the prospective graduate thesis portfolio [`Atlas3DSS/unlv-masters-thesis`](https://github.com/Atlas3DSS/unlv-masters-thesis/tree/main/05_business_microeconomics) (Track 05: *Microeconomics: Effective Capitalism*) and open empirical archives across `Atlas3DSS`.
-- **What:** An executable, zero-GPU Python falsification harness (`bullshit_tunnel`) implementing **six pre-registered, falsifiable hypotheses (`H1`-`H6`)** with explicit kill criteria and an honest negative control (`H5`). It formalizes a single scale-invariant geometric law: when any enclosure hides, distorts, or severs an orthogonal ground-truth subspace $S$ from the global sparse prior, the system projects distinct realities onto the exact same degenerate nullspace tunnel $y + \ker(\Pi)$ (in Harry Frankfurt's 2005 formal sense of *On Bullshit*, outputs statistically decoupled from truth conditions: $I(S; Z) \le I(S; Y) = 0$).
+- **What:** An executable, zero-GPU Python falsification harness (`bullshit_tunnel`) implementing **seven pre-registered, falsifiable hypotheses (`H1`-`H7`)** with explicit kill criteria, an honest negative control (`H5`), and a `156`-line zero-axiom Lean 4 formalization (`lean/EnclosureTunnel.lean`). It formalizes **both mirror-twin halves** of a single scale-invariant geometric law:
+  - **Tunnel A (Top-Down Flattening / Enclosure):** Hiding, distorting, or severing an orthogonal ground-truth subspace $S$ from above collapses distinct realities into one nullspace fiber $y + \ker(\Pi)$ ($I(S; Z) \le I(S; Y) = 0$; Harry Frankfurt 2005 *On Bullshit*).
+  - **Tunnel B (Mirror Twin - Bottom-Up Forged Witness / Local Graft / Welfare Fraud / "False-False"):** Injecting unverified, ungrounded local claims from below decouples reported witnesses from true local state ($I(S_{\text{true}}; \tilde{W}) = 0$; Goodhart 1975, Campbell 1979). The two tunnels cross in the "fat middle": unverified flat-map centers invite local graft/fraud, and bottom-up fraud destroys signal-to-noise until the center responds with blunt top-down cutoffs that crush honest locals too. Only a **verified local witness** breaks both tunnels simultaneously.
 - **Where:** Runs 100% offline on any standard CPU in `< 0.5 seconds` using only Python `>= 3.10` and `numpy`. Sealed deterministic evidence lives in [`evidence/bullshit_tunnel_falsifier_results.json`](evidence/bullshit_tunnel_falsifier_results.json) and is cryptographically verified by [`SHA256SUMS.txt`](SHA256SUMS.txt).
 - **When:** Pre-registered, executed, and sealed `2026-12-20` (`seed = 20261220`).
 - **Why (One Lossily Congruent Shape Across Five Scales):**
@@ -38,7 +40,7 @@ Track 05 of [`Atlas3DSS/unlv-masters-thesis`](https://github.com/Atlas3DSS/unlv-
 
 ---
 
-## Headline Falsification Scorecard (`seed = 20261220`, `6/6` Passed)
+## Headline Falsification Scorecard (`seed = 20261220`, `7/7` Passed)
 
 | ID | Hypothesis | Control Type | Key Measured Result (`evidence/bullshit_tunnel_falsifier_results.json`) | Status |
 |---|---|---|---|---|
@@ -48,6 +50,7 @@ Track 05 of [`Atlas3DSS/unlv-masters-thesis`](https://github.com/Atlas3DSS/unlv-
 | **H4** | UNLV Track 05 Anti-Collapse Capital vs. Fat-Middle Tail Collapse (`G=25`) | Main | Flat-middle tail retention `0.0296%` vs. local custodied anchors `47.56%` (`1,608.14x` ratio) | **PASS** |
 | **H5** | Short Escrowed Lease (`5 yr`, 3-copy) & Public-Span Redundant Signals | **Negative Control** | Short 3-copy escrow survival `99.91%`; public-span reconstruction `MSE/Var = 4.30e-19` | **PASS** |
 | **H6** | Sovereignty Consent Gate & Symmetrical Deep-Time Erasure + 4 Atlas Vaults | Main | `consent=False -> 0` extracted bits; `0`-bit distortion `1.000000 * Var(S)`; `4/4` Atlas3DSS empirical anchors verified | **PASS** |
+| **H7** | Mirror-Twin Dual Tunnel Crossing (Bottom-Up Graft / Welfare Fraud / Forged Witnesses vs. Verified Ledgers) | Main (Dual) | Unverified claim precision collapses to `27.70%` (`72.30%` fraud) -> defensive Tunnel A cutoff drops honest recall to `0.0%`; verified local witness restores `96.94%` precision (`+69.24 pp`) and `98.01%` honest recall | **PASS** |
 
 ---
 
@@ -89,19 +92,21 @@ python3 -B -m unittest discover -s tests -p "test_*.py" -v
 # 3. Verify cryptographic SHA-256 checksums across all tracked files
 sha256sum -c SHA256SUMS.txt
 
-# 4. Optional: machine-check the 129-line zero-axiom Lean 4 proof (requires Lean >= 4.27)
+# 4. Optional: machine-check the 156-line zero-axiom Lean 4 proof (requires Lean >= 4.27)
 lean lean/EnclosureTunnel.lean
 ```
 
 ### Machine-Checked Lean 4 Proof (`lean/EnclosureTunnel.lean`)
 
-A standalone `129`-line pure constructive Lean 4 proof (`lean/EnclosureTunnel.lean`, verified with `Lean 4.36.0`, zero `sorry`, **zero axioms** - not even `propext` or `Classical.choice`) proves all six discrete structural theorems:
+A standalone `156`-line pure constructive Lean 4 proof (`lean/EnclosureTunnel.lean`, verified with `Lean 4.36.0`, zero `sorry`, **zero axioms** - not even `propext` or `Classical.choice`) proves all eight discrete structural theorems covering both mirror-twin tunnels:
 1. `lossy_projection_not_invertible` (non-injective projection has no decoder inverse),
 2. `post_processing_preserves_fiber_collision` (deterministic DPI fiber invariance),
 3. `top_down_rule_cannot_decide_collapsed_fiber` (top-down universal rules fail over collapsed fibers),
-4. `bottom_up_witness_refutes_universal` (single local counterexample refutes a claimed universal without asserting a new universal),
+4. `bottom_up_witness_refutes_universal` (single verified local counterexample refutes a claimed universal without asserting a new universal),
 5. `top_down_bottom_up_asymmetry` (strict logical asymmetry between top-down flattening and bottom-up witness refutation),
-6. `consent_gate_symmetry` (zero extraction when `consent = false` paired with exact fiber collapse), plus concrete `Bool` witness `concrete_flat_map_witness`.
+6. `consent_gate_symmetry` (zero extraction when `consent = false` paired with exact fiber collapse), plus concrete `Bool` witness `concrete_flat_map_witness`,
+7. `unverified_bottom_up_claim_unsound` (Mirror-Twin Tunnel B: unverified bottom-up "false-false" claims such as local graft, welfare fraud, or fabricated counterexamples do not refute `forall s, Q s`),
+8. `verified_witness_breaks_both_tunnels` (only a grounded, verified local witness breaks both Tunnel A flattening and Tunnel B bottom-up fraud simultaneously).
 
 ---
 

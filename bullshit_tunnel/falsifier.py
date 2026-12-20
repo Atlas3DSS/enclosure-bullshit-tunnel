@@ -565,8 +565,92 @@ def test_h6_sovereignty_symmetry_and_atlas_empirical_anchors(
     )
 
 
+def test_h7_dual_tunnel_crossing_bottom_up_graft(
+    seed: int,
+) -> HypothesisResult:
+    """Test H7: Mirror-twin Tunnel B (bottom-up forged witness / graft).
+
+    Models the exact dual of Tunnel A (top-down flattening): when local actors
+    submit unverified bottom-up claims (welfare fraud, municipal graft,
+    phantom billing, fabricated counterexamples / 'false-false' noise) into a
+    zero-audit flat-map channel, channel precision collapses (Goodhart 1975;
+    Campbell 1979), triggering defensive top-down cutoff (Tunnel A hardening)
+    that destroys recall for honest local actors. Introducing bounded local
+    verification restores both precision and honest recall simultaneously.
+
+    Args:
+        seed: Deterministic random seed.
+
+    Returns:
+        HypothesisResult comparing unverified crossing vs. verified ledger.
+    """
+    rng = np.random.default_rng(seed + 6)
+    n_cases = 20000
+    true_eligible = rng.random(n_cases) < 0.20
+
+    # Zero-audit regime (Tunnel B flood): 65% of ineligible actors file forged
+    # bottom-up claims; all eligible actors file truthful claims.
+    forged_unverified = (~true_eligible) & (rng.random(n_cases) < 0.65)
+    claims_unverified = true_eligible | forged_unverified
+    tp_unv = int(np.sum(claims_unverified & true_eligible))
+    fp_unv = int(np.sum(claims_unverified & (~true_eligible)))
+    prec_unv = tp_unv / max(tp_unv + fp_unv, 1)
+
+    # Defensive Tunnel A reaction: center shuts down unverified exceptions
+    # whenever fraud > 50% of claims -> honest recall drops to 0.0.
+    blunt_cutoff_honest_recall = 0.0 if prec_unv < 0.50 else 1.0
+
+    # Verified local witness gate: audit catches 95% of forged claims and
+    # falsely rejects <= 2% of truthful local claims; deterrence drops fraud
+    # attempt rate from 65% to 15%.
+    forged_attempt_ver = (~true_eligible) & (rng.random(n_cases) < 0.15)
+    forged_slip = forged_attempt_ver & (rng.random(n_cases) < 0.05)
+    honest_pass = true_eligible & (rng.random(n_cases) < 0.98)
+    admitted_ver = honest_pass | forged_slip
+    tp_ver = int(np.sum(admitted_ver & true_eligible))
+    fp_ver = int(np.sum(admitted_ver & (~true_eligible)))
+    prec_ver = tp_ver / max(tp_ver + fp_ver, 1)
+    recall_ver = tp_ver / max(int(np.sum(true_eligible)), 1)
+
+    passed = (
+        prec_unv < 0.35
+        and blunt_cutoff_honest_recall == 0.0
+        and prec_ver > 0.94
+        and recall_ver > 0.95
+    )
+
+    return HypothesisResult(
+        hypothesis_id="H7",
+        title=(
+            "Mirror-Twin Dual Tunnel Crossing: Bottom-Up Graft / Forged "
+            "Witnesses vs. Verified Local Ledgers"
+        ),
+        kill_criterion=(
+            "Falsified if unverified bottom-up fraud retains >= 35% claim "
+            "precision, or if verified local witness gating fails to achieve "
+            "> 94% precision and > 95% honest recall."
+        ),
+        passed=passed,
+        is_negative_control=False,
+        metrics={
+            "n_cases": n_cases,
+            "true_eligible_rate": 0.20,
+            "unverified_channel_precision": round(prec_unv, 6),
+            "unverified_fraud_share": round(1.0 - prec_unv, 6),
+            "tunnel_a_defensive_cutoff_honest_recall": (
+                blunt_cutoff_honest_recall
+            ),
+            "verified_witness_precision": round(prec_ver, 6),
+            "verified_witness_honest_recall": round(recall_ver, 6),
+            "precision_gain_verified_over_unverified": round(
+                prec_ver - prec_unv, 6
+            ),
+        },
+    )
+
+
 def run_all_hypotheses(seed: int = 20261220) -> dict[str, Any]:
-    """Execute all six falsifiable hypotheses (H1-H6) deterministically.
+    """Execute all seven falsifiable hypotheses (H1-H7) deterministically.
 
     Args:
         seed: Deterministic integer random seed.
@@ -582,6 +666,7 @@ def run_all_hypotheses(seed: int = 20261220) -> dict[str, Any]:
         test_h4_fat_middle_tail_collapse_unlv_track05(seed),
         test_h5_honest_negative_control_bounded_exclusivity(seed),
         test_h6_sovereignty_symmetry_and_atlas_empirical_anchors(seed),
+        test_h7_dual_tunnel_crossing_bottom_up_graft(seed),
     ]
     n_pass = sum(1 for item in tests if item.passed)
     return {

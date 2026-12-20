@@ -4,8 +4,8 @@
   "seed": 20261220,
   "unlv_thesis_link": "https://github.com/Atlas3DSS/unlv-masters-thesis/tree/main/05_business_microeconomics",
   "summary": {
-    "total_hypotheses": 6,
-    "passed": 6,
+    "total_hypotheses": 7,
+    "passed": 7,
     "failed": 0,
     "all_passed": true
   },
@@ -118,6 +118,23 @@
         "extracted_bits_without_consent": 0,
         "zero_info_distortion_over_var_S": 1.0,
         "empirical_anchors_count": 4
+      }
+    },
+    {
+      "hypothesis_id": "H7",
+      "title": "Mirror-Twin Dual Tunnel Crossing: Bottom-Up Graft / Forged Witnesses vs. Verified Local Ledgers",
+      "kill_criterion": "Falsified if unverified bottom-up fraud retains >= 35% claim precision, or if verified local witness gating fails to achieve > 94% precision and > 95% honest recall.",
+      "passed": true,
+      "is_negative_control": false,
+      "metrics": {
+        "n_cases": 20000,
+        "true_eligible_rate": 0.2,
+        "unverified_channel_precision": 0.277019,
+        "unverified_fraud_share": 0.722981,
+        "tunnel_a_defensive_cutoff_honest_recall": 0.0,
+        "verified_witness_precision": 0.969418,
+        "verified_witness_honest_recall": 0.980141,
+        "precision_gain_verified_over_unverified": 0.692399
       }
     }
   ],
