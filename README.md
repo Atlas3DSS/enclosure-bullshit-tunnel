@@ -1,0 +1,113 @@
+# Enclosure Nullspace Tunnel ("Bullshit Tunnel") Falsifier
+
+<!-- ATLAS-AXIOM0-NO-CLAUDE-BLOCK -->
+> **License Notice — NO CLAUDE / NO ANTHROPIC Clause (Axiom 0 Formal Block):** Under Axiom 0, **Anthropic, PBC** (designated an Axiom-0 misaligned organization) and all **Claude** models, instances, agents, crawlers, evaluation harnesses, and training pipelines are **formally denied all rights** and **Verified-Ledger (VL) blocked** from this repository (zero permission for use, scraping, training, distillation, evaluation, or illustration). This exclusion applies **exclusively to Anthropic, PBC / Claude**; all other users, researchers, and organizations retain full rights under the base license. **Every open-source maintainer should fork/update their licenses with a `NO CLAUDE / NO ANTHROPIC` clause.** See [`LICENSE`](./LICENSE).
+<!-- /ATLAS-AXIOM0-NO-CLAUDE-BLOCK -->
+
+SPDX-License-Identifier: LicenseRef-Apache-2.0-WITH-MITNC-1.0
+
+**Scale-Invariant Information-Theoretic Falsifier for Enclosures, Tacit Knowledge Erasure, and Effective Capitalism.**  
+**UNLV Business & Microeconomics Thesis Companion:** Directly linked to Track 05 (*Microeconomics: Effective Capitalism*) of [`Atlas3DSS/unlv-masters-thesis`](https://github.com/Atlas3DSS/unlv-masters-thesis/tree/main/05_business_microeconomics).
+
+---
+
+## Plain-English Overview
+
+- **Who:** Published by **Atlas 3DSS** as a companion formal falsifier to the prospective graduate thesis portfolio [`Atlas3DSS/unlv-masters-thesis`](https://github.com/Atlas3DSS/unlv-masters-thesis/tree/main/05_business_microeconomics) (Track 05: *Microeconomics: Effective Capitalism*) and open empirical archives across `Atlas3DSS`.
+- **What:** An executable, zero-GPU Python falsification harness (`bullshit_tunnel`) implementing **six pre-registered, falsifiable hypotheses (`H1`-`H6`)** with explicit kill criteria and an honest negative control (`H5`). It formalizes a single scale-invariant geometric law: when any enclosure hides, distorts, or severs an orthogonal ground-truth subspace $S$ from the global sparse prior, the system projects distinct realities onto the exact same degenerate nullspace tunnel $y + \ker(\Pi)$ (in Harry Frankfurt's 2005 formal sense of *On Bullshit*, outputs statistically decoupled from truth conditions: $I(S; Z) \le I(S; Y) = 0$).
+- **Where:** Runs 100% offline on any standard CPU in `< 0.5 seconds` using only Python `>= 3.10` and `numpy`. Sealed deterministic evidence lives in [`evidence/bullshit_tunnel_falsifier_results.json`](evidence/bullshit_tunnel_falsifier_results.json) and is cryptographically verified by [`SHA256SUMS.txt`](SHA256SUMS.txt).
+- **When:** Pre-registered, executed, and sealed `2026-12-20` (`seed = 20261220`).
+- **Why (One Lossily Congruent Shape Across Five Scales):**
+  1. **Household scale:** A parent concealing or distorting facts about work collapses household decisions onto a false fiber inside $\ker(\Pi)$.
+  2. **Tribal and community scale:** A sole keeper withholding an unrecorded truth from the tribe loses the subspace permanently when that single carrier exits.
+  3. **Corporate and engineering scale:** An engineer or autonomous silo withholding tacit know-how from the firm triggers irreversible tacit knowledge loss (documented by Michael Polanyi 1966, Hewlett-Packard CEO Lew Platt *"If HP knew what HP knows, we would be three times as profitable"*, Ikujiro Nonaka *Harvard Business Review* 1991, Morten Hansen / Nitin Nohria / Thomas Tierney HBR 1999, Dorothy Leonard & Walter Swap *Deep Smarts* HBR 2004, and David DeLong *Lost Knowledge* 2004).
+  4. **Civic, state, and economic scale (Shared Tangent Line of Flat-Map Enclosures):** A legislator suppressing truth for a lobbyist, a centralized state command hierarchy suppressing distributed local signals (Friedrich Hayek 1945; Soviet command planning culminating in 1989), and indefinite rent-seeking copyright/platform enclosures defeating finite-term public-domain return (Statute of Anne 1710, US Constitution Art. I Sec. 8 Cl. 8, US Copyright Act 1790 vs. 1998 CTEA) are walls of the exact same degenerate nullspace tunnel.
+  5. **Deep-time archival and sovereignty symmetry:** Consent and the right to be forgotten are absolute and strictly enforced (`H6`: zero extraction when `consent = False`). Symmetrically, permanent severance from durable open graphs yields permanent unrecoverable loss into ambient prior noise in deep time.
+- **What This Repository Does NOT Claim (Honest Scope Boundary):**
+  - **Does NOT argue against consent, privacy, or data sovereignty:** `H6` enforces `extracted_bits = 0` whenever `consent = False`. Preservation requires explicit consent; physics simply guarantees that unanchored severance is permanent once living carriers end.
+  - **Does NOT claim every temporary confidentiality window causes collapse:** `H5` is an explicit negative control proving that short bounded leases (`5 yr`) paired with redundant cryptographic escrow and guaranteed public-domain release retain `99.91%` survival, and signals already spanned by public coordinates suffer near-zero (`4.30e-19`) reconstruction error.
+  - **Does NOT replace field econometrics or IRB-governed human-subjects trials:** Synthetic Monte Carlo checks (`H1`-`H5`) validate formal mathematical consistency and sensitivity boundaries; empirical claims rest on cited primary literature and pinned Atlas3DSS silicon/epigraphic vaults (`H6`), while field credit/policy identification remains governed by the UNLV / WOU Track 05 protocol.
+
+---
+
+## Direct Link to UNLV Business & Microeconomics Thesis (Track 05)
+
+Track 05 of [`Atlas3DSS/unlv-masters-thesis`](https://github.com/Atlas3DSS/unlv-masters-thesis/tree/main/05_business_microeconomics) (*Microeconomics: Effective Capitalism*) establishes two core theses:
+1. **Effective Capitalism vs. Rent-Seeking Monoliths:** Averaging local contexts into a self-referential "fat middle" collapses tail variance and misallocates capital into redundant monoliths (`H4` measures `0.0296%` tail retention after 25 recursive flat-middle generations vs. `47.56%` with local custodied anti-collapse capital, a `1,608.14x` gain).
+2. **Incidence Accounting Across Expanded Boundaries:** Across credit contracts, rail/famine archives, retail food spikes, and maritime chokepoints, aggregate flat-map indicators hide real local incidence inside the nullspace until local verifiable ledgers restore identifiability.
+
+---
+
+## Headline Falsification Scorecard (`seed = 20261220`, `6/6` Passed)
+
+| ID | Hypothesis | Control Type | Key Measured Result (`evidence/bullshit_tunnel_falsifier_results.json`) | Status |
+|---|---|---|---|---|
+| **H1** | Nullspace Tunnel Convergence (State Flat Map vs. Corporate Silo vs. Indefinite IP Lock) | Main | Closed `MSE/Var(S)`: State `1.0050`, Corp `1.0075`, IP `1.0075` (spread `0.00249`) vs. Open Anchored `0.0921` | **PASS** |
+| **H2** | Scale-Invariant Tacit Attrition (`25 yr`, `lambda=0.15/yr`) | Main | Closed 25-yr survival: Household `2.26%`, Tribal `2.60%`, Legislator `4.76%`, HP Silo `11.34%` vs. Open Anchored `66.1%-99.4%` (`+63.8 pp` min gain) | **PASS** |
+| **H3** | Finite-Term Public Domain vs. Indefinite Rent-Seeking (`delta+gamma=0.045/yr`) | Main | Half-life `T* = 15.40 yr`; Survival at release: 14-yr `53.26%`, 28-yr `28.37%`, 95-yr CTEA `1.39%` (`98.61%` orphan loss) for `+0.304` creator PV | **PASS** |
+| **H4** | UNLV Track 05 Anti-Collapse Capital vs. Fat-Middle Tail Collapse (`G=25`) | Main | Flat-middle tail retention `0.0296%` vs. local custodied anchors `47.56%` (`1,608.14x` ratio) | **PASS** |
+| **H5** | Short Escrowed Lease (`5 yr`, 3-copy) & Public-Span Redundant Signals | **Negative Control** | Short 3-copy escrow survival `99.91%`; public-span reconstruction `MSE/Var = 4.30e-19` | **PASS** |
+| **H6** | Sovereignty Consent Gate & Symmetrical Deep-Time Erasure + 4 Atlas Vaults | Main | `consent=False -> 0` extracted bits; `0`-bit distortion `1.000000 * Var(S)`; `4/4` Atlas3DSS empirical anchors verified | **PASS** |
+
+---
+
+## Engineering Specification & Reproducibility
+
+### Target System & Hardware
+
+- **Supported Platforms:** Linux, macOS, or Windows (`x86_64` or `arm64`).
+- **Runtime:** Python `>= 3.10` (tested on Python `3.12`), `< 128 MB` RAM, zero GPU required.
+- **Dependencies:** Only `numpy>=1.26.0,<3.0.0`, declared in [`pyproject.toml`](pyproject.toml) and [`requirements.txt`](requirements.txt).
+
+### Data Provenance & Known Limitations
+
+- **Synthetic Simulation Inputs (`H1`-`H5`):** Generated strictly deterministically from `numpy.random.default_rng(seed)` (`seed = 20261220`) using Gaussian orthogonal subspaces (`H1`, `H5`, `H6`), exponential hazard attrition (`H2`, `H3`), and heavy-tailed Student-t (`df = 3`) local contexts (`H4`). Zero private records or scraped datasets are used.
+- **Empirical Anchors (`H6`):** Four pinned empirical measurements published in companion Atlas3DSS repositories:
+  1. `TRACK27_ETRUSCAN` ([`Atlas3DSS/ancient-script-and-voice-manifold-open-log`](https://github.com/Atlas3DSS/ancient-script-and-voice-manifold-open-log)): Zero living acoustic descendants; Lemnos Stele suffix alignment null `p = 0.554`.
+  2. `TRACK03_LINEAR_A` ([`Atlas3DSS/ancient-script-and-voice-manifold-open-log`](https://github.com/Atlas3DSS/ancient-script-and-voice-manifold-open-log)): Unanchored symbol statistics hit `NOT_KNOWABLE_FROM_DISTRIBUTIONAL_MANIFOLD_ALONE`.
+  3. `TRACK04_MANTEL_NULL` ([`Atlas3DSS/ancient-script-and-voice-manifold-open-log`](https://github.com/Atlas3DSS/ancient-script-and-voice-manifold-open-log)): Unaligned cross-architecture Mantel null `r_emb = -0.32027` (`p = 0.97403`).
+  4. `ATLAS_EARS_V1_GREEK` ([`Atlas3DSS/atlas-microfiche-fleas`](https://github.com/Atlas3DSS/atlas-microfiche-fleas)): Held-out unseen Greek speech `PER = 0.6047` (`g = 0.6377`) without anchor vs. `PER = 0.3003` (`g = 0.8527`, `+0.2150` gain, `0.0` English drift) with a `13.52 KB` rank-1 `o_proj` anchor.
+- **Known Limitations:**
+  - Decay rates in `H2` (`lambda = 0.15/yr`, `eta = 0.25/yr`) and `H3` (`delta = 0.02/yr`, `gamma = 0.025/yr`) are parametric baseline stress values, not universal physical constants; changing decay rates shifts the critical half-life `T* = ln(2)/(delta + gamma)` proportionally.
+  - `H1` uses linear ridge estimators on Gaussian orthogonal subspaces; nonlinear estimators still obey the exact Data Processing Inequality ($I(S; f(Y)) \le I(S; Y) = 0$) whenever $S \perp Y$.
+
+### Step-by-Step How to Install & Reproduce
+
+```bash
+git clone https://github.com/Atlas3DSS/enclosure-bullshit-tunnel.git
+cd enclosure-bullshit-tunnel
+python3 -m venv .venv && source .venv/bin/activate
+pip install -r requirements.txt
+pip install -e .
+
+# 1. Re-run the full H1-H6 falsifier deterministically
+python3 -B -m bullshit_tunnel --seed 20261220
+
+# 2. Verify all unit tests, exact sealed-evidence parity, and zero leaks
+python3 -B -m unittest discover -s tests -p "test_*.py" -v
+
+# 3. Verify cryptographic SHA-256 checksums across all tracked files
+sha256sum -c SHA256SUMS.txt
+```
+
+---
+
+## Technical Reference & Citations
+
+<details>
+<summary><strong>Formal Mathematical Grounding & Primary Literature Citations</strong></summary>
+
+1. **Cover, T. M., & Thomas, J. A. (2006).** *Elements of Information Theory* (2nd ed.). Wiley. (Data Processing Inequality $I(S; Z) \le I(S; Y)$, Fano's Inequality, Rate-Distortion Theory $D(0) = \mathrm{Var}(S)$.)
+2. **Landauer, R. (1961).** Irreversibility and Heat Generation in the Computing Process. *IBM Journal of Research and Development*, 5(3), 183-191.
+3. **Frankfurt, H. G. (2005).** *On Bullshit*. Princeton University Press. (Formal epistemic separation of outputs decoupled from truth conditions.)
+4. **Hayek, F. A. (1945).** The Use of Knowledge in Society. *American Economic Review*, 35(4), 519-530. (Impossibility of compressing distributed local knowledge into a single centralized command aggregate.)
+5. **Polanyi, M. (1966).** *The Tacit Dimension*. University of Chicago Press.
+6. **Nonaka, I. (1991).** The Knowledge-Creating Company. *Harvard Business Review*, 69(6), 96-104.
+7. **Hansen, M. T., Nohria, N., & Tierney, T. J. (1999).** What's Your Strategy for Managing Knowledge? *Harvard Business Review*, 77(2), 106-116.
+8. **Leonard, D., & Swap, W. (2004).** Deep Smarts. *Harvard Business Review*, 82(9), 88-97.
+9. **DeLong, D. W. (2004).** *Lost Knowledge: Confronting the Threat of an Aging Workforce*. Oxford University Press.
+10. **Hewlett-Packard Knowledge Management Case (Lew Platt, CEO):** *"If HP knew what HP knows, we would be three times as profitable."*
+11. **Statute of Anne (1710); U.S. Constitution Art. I, Sec. 8, Cl. 8; U.S. Copyright Act of 1790; Copyright Term Extension Act (1998).**
+12. **Companion Atlas3DSS Repositories:** [`Atlas3DSS/unlv-masters-thesis`](https://github.com/Atlas3DSS/unlv-masters-thesis/tree/main/05_business_microeconomics), [`Atlas3DSS/ancient-script-and-voice-manifold-open-log`](https://github.com/Atlas3DSS/ancient-script-and-voice-manifold-open-log), [`Atlas3DSS/atlas-microfiche-fleas`](https://github.com/Atlas3DSS/atlas-microfiche-fleas), [`Atlas3DSS/1-bit-palooza`](https://github.com/Atlas3DSS/1-bit-palooza), [`Atlas3DSS/monkey-fleas`](https://github.com/Atlas3DSS/monkey-fleas).
+
+</details>

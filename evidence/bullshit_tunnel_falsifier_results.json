@@ -1,0 +1,162 @@
+{
+  "schema": "enclosure-bullshit-tunnel-falsifier-v1",
+  "certifies_zero_unknowns": false,
+  "seed": 20261220,
+  "unlv_thesis_link": "https://github.com/Atlas3DSS/unlv-masters-thesis/tree/main/05_business_microeconomics",
+  "summary": {
+    "total_hypotheses": 6,
+    "passed": 6,
+    "failed": 0,
+    "all_passed": true
+  },
+  "hypotheses": [
+    {
+      "hypothesis_id": "H1",
+      "title": "Data Processing Inequality and Nullspace Tunnel Convergence",
+      "kill_criterion": "Falsified if any closed regime achieves MSE/Var(S) < 0.95, if closed regimes diverge by >= 0.03 in normalized MSE, or if open anchored coordinates fail to reach MSE/Var(S) < 0.15.",
+      "passed": true,
+      "is_negative_control": false,
+      "metrics": {
+        "prior_var_S": 0.995249,
+        "state_flat_map_mse_ratio": 1.005023,
+        "corporate_silo_mse_ratio": 1.007462,
+        "indefinite_ip_lock_mse_ratio": 1.007513,
+        "closed_regime_spread": 0.00249,
+        "open_anchored_mse_ratio": 0.092071
+      }
+    },
+    {
+      "hypothesis_id": "H2",
+      "title": "Scale-Invariant Tacit Knowledge Loss Under Carrier Attrition",
+      "kill_criterion": "Falsified if any enclosed scale retains >= 15% survival at 25 yr or if open verified anchoring improves survival by <= +50 pp.",
+      "passed": true,
+      "is_negative_control": false,
+      "metrics": {
+        "horizon_years": 25,
+        "carrier_exit_rate_per_yr": 0.15,
+        "externalization_rate_per_yr": 0.25,
+        "closed_survival_25yr": {
+          "household_parent_concealment_k1": 0.0226,
+          "tribal_sole_keeper_k1": 0.026,
+          "legislator_lobbyist_caucus_k2": 0.0476,
+          "corporate_hp_silo_k5": 0.1134
+        },
+        "open_anchored_survival_25yr": {
+          "household_parent_concealment_k1": 0.6608,
+          "tribal_sole_keeper_k1": 0.6714,
+          "legislator_lobbyist_caucus_k2": 0.8934,
+          "corporate_hp_silo_k5": 0.9942
+        },
+        "min_open_minus_closed_gain": 0.6382
+      }
+    },
+    {
+      "hypothesis_id": "H3",
+      "title": "Finite-Term Public-Domain Return vs. Indefinite Rent-Seeking Orphan-Work Erasure",
+      "kill_criterion": "Falsified if 95-yr corporate enclosure retains >= 5% unanchored survival at release under combined media+tacit decay 0.045/yr, or if 14-yr finite return drops below 50% survival.",
+      "passed": true,
+      "is_negative_control": false,
+      "metrics": {
+        "media_decay_per_yr": 0.02,
+        "tacit_context_decay_per_yr": 0.025,
+        "critical_half_life_T_star_yr": 15.4033,
+        "survival_at_public_domain_entry": {
+          "statute_of_anne_1710_14yr": 0.532592,
+          "us_copyright_1790_renewal_28yr": 0.283654,
+          "ctea_1998_corporate_95yr": 0.013912,
+          "indefinite_enclosure_200yr": 0.000123
+        },
+        "orphan_loss_fraction": {
+          "statute_of_anne_1710_14yr": 0.467408,
+          "us_copyright_1790_renewal_28yr": 0.716346,
+          "ctea_1998_corporate_95yr": 0.986088,
+          "indefinite_enclosure_200yr": 0.999877
+        },
+        "creator_pv_share_at_4pct_discount": {
+          "statute_of_anne_1710_14yr": 0.428791,
+          "us_copyright_1790_renewal_28yr": 0.67372,
+          "ctea_1998_corporate_95yr": 0.977629,
+          "indefinite_enclosure_200yr": 0.999665
+        },
+        "marginal_creator_pv_28yr_to_95yr": 0.303909
+      }
+    },
+    {
+      "hypothesis_id": "H4",
+      "title": "UNLV Track 05 Anti-Collapse Capital vs. Fat-Middle Tail Collapse",
+      "kill_criterion": "Falsified if unanchored recursive fat-middle averaging retains >= 1% of tail variance after 25 generations or if anchored local contexts fail to retain > 35% of tail variance.",
+      "passed": true,
+      "is_negative_control": false,
+      "metrics": {
+        "generations": 25,
+        "initial_tail_var": 12.665029,
+        "monolith_fat_middle_tail_retention": 0.000296,
+        "local_anchored_tail_retention": 0.47563,
+        "retention_ratio_open_over_mono": 1608.14
+      }
+    },
+    {
+      "hypothesis_id": "H5",
+      "title": "Negative Control: Short Escrowed Leases and Public-Span Signals",
+      "kill_criterion": "Falsified if the model predicts catastrophic loss on a 5-yr 3-copy escrowed lease (survival <= 0.99) or on signals already spanned by public coordinates (MSE/Var >= 1e-6).",
+      "passed": true,
+      "is_negative_control": true,
+      "metrics": {
+        "short_escrow_5yr_3copy_survival": 0.999138,
+        "short_escrow_loss_prob": 0.00086178,
+        "public_span_redundant_mse_ratio": 4.303e-19
+      }
+    },
+    {
+      "hypothesis_id": "H6",
+      "title": "Sovereignty Consent Invariant and Symmetrical Deep-Time Erasure",
+      "kill_criterion": "Falsified if consent=False permits > 0 extracted bits or if 0-bit erasure permits distortion below Var(S).",
+      "passed": true,
+      "is_negative_control": false,
+      "metrics": {
+        "consent_flag": false,
+        "extracted_bits_without_consent": 0,
+        "zero_info_distortion_over_var_S": 1.0,
+        "empirical_anchors_count": 4
+      }
+    }
+  ],
+  "empirical_anchors": [
+    {
+      "anchor_id": "TRACK27_ETRUSCAN",
+      "domain": "Extinct isolate phonology",
+      "repo": "Atlas3DSS/ancient-script-and-voice-manifold-open-log",
+      "metric_name": "Lemnos Stele suffix alignment p-value",
+      "unanchored_value": "p = 0.554 (zero living descendants)",
+      "anchored_value": "N/A (extinct isolate, unrecoverable)",
+      "mechanism": "Zero living acoustic descendants disallow genetic interpolation; unbridged isolate collapses to null."
+    },
+    {
+      "anchor_id": "TRACK03_LINEAR_A",
+      "domain": "Undeciphered script morphology",
+      "repo": "Atlas3DSS/ancient-script-and-voice-manifold-open-log",
+      "metric_name": "Distributional phonetic identifiability",
+      "unanchored_value": "NOT_KNOWABLE_FROM_DISTRIBUTIONAL_MANIFOLD_ALONE",
+      "anchored_value": "Deciphered controls (Linear B / Cypriot) anchored",
+      "mechanism": "Symbol co-occurrence alone cannot invert missing phonetic coordinates without external anchors."
+    },
+    {
+      "anchor_id": "TRACK04_MANTEL_NULL",
+      "domain": "Cross-architecture latent projection",
+      "repo": "Atlas3DSS/ancient-script-and-voice-manifold-open-log",
+      "metric_name": "DeepSeek-V4.1 x Qwen3-TTS Mantel r_emb",
+      "unanchored_value": "r_emb = -0.32027 (p = 0.97403)",
+      "anchored_value": "Requires explicit shared basis alignment",
+      "mechanism": "Unaligned high-dimensional spaces do not spontaneously reconstruct missing structure across architectures."
+    },
+    {
+      "anchor_id": "ATLAS_EARS_V1_GREEK",
+      "domain": "Zero-overlap unseen speech subspace",
+      "repo": "Atlas3DSS/atlas-microfiche-fleas",
+      "metric_name": "Held-out Greek PER and geodesic g",
+      "unanchored_value": "PER = 0.6047, g = 0.6377 (r=0)",
+      "anchored_value": "PER = 0.3003, g = 0.8527 (13.52 KB r=1 anchor)",
+      "mechanism": "Unseen phonetic subspace fails near noise without anchor; injecting 13.52 KB rank-1 coordinates recovers +0.2150 g with 0.0 English drift."
+    }
+  ]
+}

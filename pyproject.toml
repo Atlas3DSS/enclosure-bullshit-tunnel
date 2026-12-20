@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "enclosure-bullshit-tunnel"
+version = "0.1.0"
+description = "Scale-invariant information-theoretic falsifier for enclosures, tacit knowledge erasure, and effective capitalism (tied to UNLV Track 05 Microeconomics)."
+readme = "README.md"
+requires-python = ">=3.10"
+license = {file = "LICENSE"}
+authors = [{name = "Atlas 3DSS"}]
+dependencies = [
+    "numpy>=1.26.0,<3.0.0",
+]
+
+[tool.setuptools.packages.find]
+include = ["bullshit_tunnel*"]
