@@ -88,7 +88,20 @@ python3 -B -m unittest discover -s tests -p "test_*.py" -v
 
 # 3. Verify cryptographic SHA-256 checksums across all tracked files
 sha256sum -c SHA256SUMS.txt
+
+# 4. Optional: machine-check the 129-line zero-axiom Lean 4 proof (requires Lean >= 4.27)
+lean lean/EnclosureTunnel.lean
 ```
+
+### Machine-Checked Lean 4 Proof (`lean/EnclosureTunnel.lean`)
+
+A standalone `129`-line pure constructive Lean 4 proof (`lean/EnclosureTunnel.lean`, verified with `Lean 4.36.0`, zero `sorry`, **zero axioms** - not even `propext` or `Classical.choice`) proves all six discrete structural theorems:
+1. `lossy_projection_not_invertible` (non-injective projection has no decoder inverse),
+2. `post_processing_preserves_fiber_collision` (deterministic DPI fiber invariance),
+3. `top_down_rule_cannot_decide_collapsed_fiber` (top-down universal rules fail over collapsed fibers),
+4. `bottom_up_witness_refutes_universal` (single local counterexample refutes a claimed universal without asserting a new universal),
+5. `top_down_bottom_up_asymmetry` (strict logical asymmetry between top-down flattening and bottom-up witness refutation),
+6. `consent_gate_symmetry` (zero extraction when `consent = false` paired with exact fiber collapse), plus concrete `Bool` witness `concrete_flat_map_witness`.
 
 ---
 
