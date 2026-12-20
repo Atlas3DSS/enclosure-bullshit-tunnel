@@ -1,0 +1,48 @@
+{
+  "schema": "atlas-held-out-prereg-v1",
+  "prereg_id": "PREREG-HELD-OUT-MICROFINANCE-DUAL-TUNNEL-01",
+  "frozen_utc": "2026-12-20T18:28:00Z",
+  "certifies_zero_unknowns": false,
+  "status": "FROZEN_BEFORE_DATA_FETCH",
+  "derived_from": {
+    "repo": "Atlas3DSS/enclosure-bullshit-tunnel",
+    "lean_proof": "lean/EnclosureTunnel.lean (Theorems 1-8, zero axioms)",
+    "python_harness": "bullshit_tunnel/falsifier.py (H1-H7)",
+    "unlv_thesis_track": "Atlas3DSS/unlv-masters-thesis/05_business_microeconomics"
+  },
+  "excluded_in_sample_literature_not_scored_as_held_out": [
+    "Karlan & Zinman (2009) South African credit experiment",
+    "Herzenstein, Sonenshein & Dholakia (2011) Prosper.com narratives",
+    "Meager (2019) 7-RCT Bayesian hierarchical microcredit synthesis"
+  ],
+  "held_out_predictions": [
+    {
+      "id": "MF-P1",
+      "mechanism": "Single-creditor flat-map projection (Tunnel A) invites cross-creditor payment substitution (Tunnel B)",
+      "untouched_target_dataset": "South African National Treasury Municipal Aged-Creditor Records (30 June 2024, items 0100 vs 0600)",
+      "prediction": "Among bulk-electricity purchasers with >90-day electricity arrears >= 1% of annual purchases and a loan instalment due >90 days earlier, >50% (worst-case lower bound over unresolved records) show zero >90-day arrears on the loan-only monitor.",
+      "kill_criterion": "Falsified if the worst-case upper bound is <= 50%."
+    },
+    {
+      "id": "MF-P2",
+      "mechanism": "Unverified self-report narratives collapse under Goodhart/Campbell gaming (Tunnel B), whereas third-party verified cash-flow/utility witnesses retain mutual information",
+      "untouched_target_dataset": "Any untouched post-2020 public microfinance or P2P loan replication archive containing both unverified borrower narrative/purpose text and verified cash-flow or utility payment telemetry",
+      "prediction": "Controlling for baseline credit grade, unverified narrative optimism yields zero or negative repayment lift (beta <= 0), while third-party verified payment telemetry yields strictly positive out-of-sample AUC/repayment lift (beta > 0, p < 0.05).",
+      "kill_criterion": "Falsified if unverified borrower narrative optimism beats verified telemetry out-of-sample."
+    },
+    {
+      "id": "MF-P3",
+      "mechanism": "Verified local peer witness breaks Tunnel B fraud without triggering Tunnel A cutoff, EXCEPT under co-aligned peer collusion where verifier and borrower share identical payoff",
+      "untouched_target_dataset": "Any untouched public group-lending microfinance audit dataset distinguishing independent local peer monitors from kinship or shared-business co-aligned guarantors",
+      "prediction": "Independent local peer audits reduce strategic default vs zero-audit individual loans, while co-aligned/collusive peer ties without independent audit fail to beat individual baselines (default odds ratio >= 1.0).",
+      "kill_criterion": "Falsified if co-aligned/collusive peer ties without independent audit match or beat non-collusive local audits on net recovery."
+    },
+    {
+      "id": "MF-P4",
+      "mechanism": "Mean-only program evaluation projects heavy-tailed household incidence into ker(pi) (Tunnel A fat middle)",
+      "untouched_target_dataset": "Any post-2019 randomized microcredit evaluation with public household profit microdata strictly excluded from Meager (2019)",
+      "prediction": "Median fortnightly/monthly household profit QTE remains < 0.5 * mean ATE alongside variance expansion (SD_treat / SD_ctrl > 1.25).",
+      "kill_criterion": "Falsified if median profit QTE >= 0.8 * mean ATE with SD_treat / SD_ctrl <= 1.10."
+    }
+  ]
+}
