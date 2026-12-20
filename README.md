@@ -17,7 +17,7 @@ SPDX-License-Identifier: LicenseRef-Apache-2.0-WITH-MITNC-1.0
 - **What:** An executable, zero-GPU Python falsification harness (`bullshit_tunnel`) implementing **seven pre-registered, falsifiable hypotheses (`H1`-`H7`)** with explicit kill criteria, an honest negative control (`H5`), and a `156`-line zero-axiom Lean 4 formalization (`lean/EnclosureTunnel.lean`). It formalizes **both mirror-twin halves** of a single scale-invariant geometric law:
   - **Tunnel A (Top-Down Flattening / Enclosure):** Hiding, distorting, or severing an orthogonal ground-truth subspace $S$ from above collapses distinct realities into one nullspace fiber $y + \ker(\Pi)$ ($I(S; Z) \le I(S; Y) = 0$; Harry Frankfurt 2005 *On Bullshit*).
   - **Tunnel B (Mirror Twin - Bottom-Up Forged Witness / Local Graft / Welfare Fraud / "False-False"):** Injecting unverified, ungrounded local claims from below decouples reported witnesses from true local state ($I(S_{\text{true}}; \tilde{W}) = 0$; Goodhart 1975, Campbell 1979). The two tunnels cross in the "fat middle": unverified flat-map centers invite local graft/fraud, and bottom-up fraud destroys signal-to-noise until the center responds with blunt top-down cutoffs that crush honest locals too. Only a **verified local witness** breaks both tunnels simultaneously.
-- **Where:** Runs 100% offline on any standard CPU in `< 0.5 seconds` using only Python `>= 3.10` and `numpy`. Sealed deterministic evidence lives in [`evidence/bullshit_tunnel_falsifier_results.json`](evidence/bullshit_tunnel_falsifier_results.json) and is cryptographically verified by [`SHA256SUMS.txt`](SHA256SUMS.txt).
+- **Where:** Runs 100% offline on any standard CPU in `< 0.5 seconds` using only Python `>= 3.10` and `numpy`. Sealed deterministic evidence lives in [`evidence/bullshit_tunnel_falsifier_results.json`](evidence/bullshit_tunnel_falsifier_results.json), the frozen held-out microfinance pre-registration lives in [`evidence/PREREG_HELD_OUT_MICROFINANCE_DUAL_TUNNEL_01.json`](evidence/PREREG_HELD_OUT_MICROFINANCE_DUAL_TUNNEL_01.json), and all 12 hashed files (13 tracked total) are verified by [`SHA256SUMS.txt`](SHA256SUMS.txt).
 - **When:** Pre-registered, executed, and sealed `2026-12-20` (`seed = 20261220`).
 - **Why (One Lossily Congruent Shape Across Five Scales):**
   1. **Household scale:** A parent concealing or distorting facts about work collapses household decisions onto a false fiber inside $\ker(\Pi)$.
@@ -28,7 +28,7 @@ SPDX-License-Identifier: LicenseRef-Apache-2.0-WITH-MITNC-1.0
 - **What This Repository Does NOT Claim (Honest Scope Boundary):**
   - **Does NOT argue against consent, privacy, or data sovereignty:** `H6` enforces `extracted_bits = 0` whenever `consent = False`. Preservation requires explicit consent; physics simply guarantees that unanchored severance is permanent once living carriers end.
   - **Does NOT claim every temporary confidentiality window causes collapse:** `H5` is an explicit negative control proving that short bounded leases (`5 yr`) paired with redundant cryptographic escrow and guaranteed public-domain release retain `99.91%` survival, and signals already spanned by public coordinates suffer near-zero (`4.30e-19`) reconstruction error.
-  - **Does NOT replace field econometrics or IRB-governed human-subjects trials:** Synthetic Monte Carlo checks (`H1`-`H5`) validate formal mathematical consistency and sensitivity boundaries; empirical claims rest on cited primary literature and pinned Atlas3DSS silicon/epigraphic vaults (`H6`), while field credit/policy identification remains governed by the UNLV / WOU Track 05 protocol.
+  - **Does NOT replace field econometrics or IRB-governed human-subjects trials:** Synthetic Monte Carlo checks (`H1`-`H5`, `H7`) validate formal mathematical consistency and sensitivity boundaries; empirical claims rest on cited primary literature and pinned Atlas3DSS silicon/epigraphic vaults (`H6`), while held-out empirical microfinance checks remain pre-registered and unrun (`FROZEN_BEFORE_DATA_FETCH`) alongside the UNLV / WOU Track 05 protocol.
 
 ---
 
@@ -54,6 +54,12 @@ Track 05 of [`Atlas3DSS/unlv-masters-thesis`](https://github.com/Atlas3DSS/unlv-
 
 ---
 
+### Pre-Registered Held-Out Microfinance Predictions (`FROZEN_BEFORE_DATA_FETCH`)
+
+Committed prior to data fetch (`6ef9695`, frozen `2026-12-20T18:28:00Z`), [`evidence/PREREG_HELD_OUT_MICROFINANCE_DUAL_TUNNEL_01.json`](evidence/PREREG_HELD_OUT_MICROFINANCE_DUAL_TUNNEL_01.json) (`SHA-256: c90a65a801249c1da339ebcafc202b4977feec6680aaed70fb01fc975091eea6`, `certifies_zero_unknowns: false`) locks four out-of-sample predictions (`MF-P1`..`MF-P4`) with explicit kill criteria and explicitly excludes Karlan & Zinman (2009), Herzenstein, Sonenshein & Dholakia (2011), and Meager (2019) from held-out scoring. These held-out datasets have not been fetched or scored yet.
+
+---
+
 ## Engineering Specification & Reproducibility
 
 ### Target System & Hardware
@@ -64,7 +70,7 @@ Track 05 of [`Atlas3DSS/unlv-masters-thesis`](https://github.com/Atlas3DSS/unlv-
 
 ### Data Provenance & Known Limitations
 
-- **Synthetic Simulation Inputs (`H1`-`H5`):** Generated strictly deterministically from `numpy.random.default_rng(seed)` (`seed = 20261220`) using Gaussian orthogonal subspaces (`H1`, `H5`, `H6`), exponential hazard attrition (`H2`, `H3`), and heavy-tailed Student-t (`df = 3`) local contexts (`H4`). Zero private records or scraped datasets are used.
+- **Synthetic Simulation Inputs (`H1`-`H5`, `H7`):** Generated strictly deterministically from `numpy.random.default_rng(seed)` (`seed = 20261220`) using Gaussian orthogonal subspaces (`H1`, `H5`, `H6`), exponential hazard attrition (`H2`, `H3`), heavy-tailed Student-t (`df = 3`) local contexts (`H4`), and Bernoulli dual-tunnel claim/audit draws (`n_cases = 20,000`, `true_eligible_rate = 0.20`, `H7`). Zero private records or scraped datasets are used.
 - **Empirical Anchors (`H6`):** Four pinned empirical measurements published in companion Atlas3DSS repositories:
   1. `TRACK27_ETRUSCAN` ([`Atlas3DSS/ancient-script-and-voice-manifold-open-log`](https://github.com/Atlas3DSS/ancient-script-and-voice-manifold-open-log)): Zero living acoustic descendants; Lemnos Stele suffix alignment null `p = 0.554`.
   2. `TRACK03_LINEAR_A` ([`Atlas3DSS/ancient-script-and-voice-manifold-open-log`](https://github.com/Atlas3DSS/ancient-script-and-voice-manifold-open-log)): Unanchored symbol statistics hit `NOT_KNOWABLE_FROM_DISTRIBUTIONAL_MANIFOLD_ALONE`.
@@ -83,18 +89,22 @@ python3 -m venv .venv && source .venv/bin/activate
 pip install -r requirements.txt
 pip install -e .
 
-# 1. Re-run the full H1-H6 falsifier deterministically
+# 1. Re-run the full H1-H7 falsifier deterministically
 python3 -B -m bullshit_tunnel --seed 20261220
 
-# 2. Verify all unit tests, exact sealed-evidence parity, and zero leaks
+# 2. Verify all 5 unit tests, exact sealed-evidence parity, and zero leaks
 python3 -B -m unittest discover -s tests -p "test_*.py" -v
 
-# 3. Verify cryptographic SHA-256 checksums across all tracked files
-sha256sum -c SHA256SUMS.txt
+# 3. Verify cryptographic SHA-256 checksums across all 12 hashed files (13 tracked total)
+sha256sum --strict -c SHA256SUMS.txt
 
 # 4. Optional: machine-check the 156-line zero-axiom Lean 4 proof (requires Lean >= 4.27)
 lean lean/EnclosureTunnel.lean
 ```
+
+### Opt-In Integration Hooks
+
+This falsifier runs standalone offline with Python `>= 3.10` and `numpy` only and imposes no external workflow. Users integrating deterministic falsification ledgers or verified receipts into broader Atlas stacks can optionally inspect [`Atlas3DSS/atlas-ingine`](https://github.com/Atlas3DSS/atlas-ingine), [`Atlas3DSS/atlas-verified-ledger`](https://github.com/Atlas3DSS/atlas-verified-ledger), [`Atlas3DSS/atlas-decision-966`](https://github.com/Atlas3DSS/atlas-decision-966), and [`Atlas3DSS/atlas-omni-wallet`](https://github.com/Atlas3DSS/atlas-omni-wallet).
 
 ### Machine-Checked Lean 4 Proof (`lean/EnclosureTunnel.lean`)
 
