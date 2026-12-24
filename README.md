@@ -6,7 +6,7 @@
 
 SPDX-License-Identifier: LicenseRef-Apache-2.0-WITH-MITNC-1.0
 
-**Scale-Invariant Information-Theoretic Falsifier for Enclosures, Tacit Knowledge Erasure, and Effective Capitalism.**  
+**Stylized Information-Theoretic Falsifier and Structural Model for Enclosures, Tacit Knowledge Erasure, and Effective Capitalism.** (`certifies_zero_unknowns: false`)  
 **UNLV Business & Microeconomics Thesis Companion:** Directly linked to Track 05 (*Microeconomics: Effective Capitalism*) of [`Atlas3DSS/unlv-masters-thesis`](https://github.com/Atlas3DSS/unlv-masters-thesis/tree/main/05_business_microeconomics).
 
 ---
@@ -14,21 +14,21 @@ SPDX-License-Identifier: LicenseRef-Apache-2.0-WITH-MITNC-1.0
 ## Plain-English Overview
 
 - **Who:** Published by **Atlas 3DSS** as a companion formal falsifier to the prospective graduate thesis portfolio [`Atlas3DSS/unlv-masters-thesis`](https://github.com/Atlas3DSS/unlv-masters-thesis/tree/main/05_business_microeconomics) (Track 05: *Microeconomics: Effective Capitalism*) and open empirical archives across `Atlas3DSS`.
-- **What:** An executable, zero-GPU Python falsification harness (`bullshit_tunnel`) implementing **seven pre-registered, falsifiable hypotheses (`H1`-`H7`)** with explicit kill criteria, an honest negative control (`H5`), and a `156`-line zero-axiom Lean 4 formalization (`lean/EnclosureTunnel.lean`). It formalizes **both mirror-twin halves** of a single scale-invariant geometric law:
+- **What:** An executable, zero-GPU Python falsification harness (`bullshit_tunnel`) implementing **seven pre-registered, falsifiable synthetic hypotheses (`H1`-`H7`)** with explicit kill criteria, an honest negative control (`H5`), and a `156`-line zero-axiom Lean 4 formalization (`lean/EnclosureTunnel.lean`). It implements a **stylized local information-theoretic model** covering two mirror-twin failure modes (used as a structural analogy across institutional contexts, not a proven universal physical or sociological law):
   - **Tunnel A (Top-Down Flattening / Enclosure):** Hiding, distorting, or severing an orthogonal ground-truth subspace $S$ from above collapses distinct realities into one nullspace fiber $y + \ker(\Pi)$ ($I(S; Z) \le I(S; Y) = 0$; Harry Frankfurt 2005 *On Bullshit*).
   - **Tunnel B (Mirror Twin - Bottom-Up Forged Witness / Local Graft / Welfare Fraud / "False-False"):** Injecting unverified, ungrounded local claims from below decouples reported witnesses from true local state ($I(S_{\text{true}}; \tilde{W}) = 0$; Goodhart 1975, Campbell 1979). The two tunnels cross in the "fat middle": unverified flat-map centers invite local graft/fraud, and bottom-up fraud destroys signal-to-noise until the center responds with blunt top-down cutoffs that crush honest locals too. Only a **verified local witness** breaks both tunnels simultaneously.
 - **Where:** Runs 100% offline on any standard CPU in `< 0.5 seconds` using only Python `>= 3.10` and `numpy`. Sealed deterministic evidence lives in [`evidence/bullshit_tunnel_falsifier_results.json`](evidence/bullshit_tunnel_falsifier_results.json) and is cryptographically verified by [`SHA256SUMS.txt`](SHA256SUMS.txt).
 - **When:** Pre-registered, executed, and sealed `2026-12-20` (`seed = 20261220`).
-- **Why (One Lossily Congruent Shape Across Five Scales):**
-  1. **Household scale:** A parent concealing or distorting facts about work collapses household decisions onto a false fiber inside $\ker(\Pi)$.
-  2. **Tribal and community scale:** A sole keeper withholding an unrecorded truth from the tribe loses the subspace permanently when that single carrier exits.
-  3. **Corporate and engineering scale:** An engineer or autonomous silo withholding tacit know-how from the firm triggers irreversible tacit knowledge loss (documented by Michael Polanyi 1966, Hewlett-Packard CEO Lew Platt *"If HP knew what HP knows, we would be three times as profitable"*, Ikujiro Nonaka *Harvard Business Review* 1991, Morten Hansen / Nitin Nohria / Thomas Tierney HBR 1999, Dorothy Leonard & Walter Swap *Deep Smarts* HBR 2004, and David DeLong *Lost Knowledge* 2004).
-  4. **Civic, state, and economic scale (Shared Tangent Line of Flat-Map Enclosures):** A legislator suppressing truth for a lobbyist, a centralized state command hierarchy suppressing distributed local signals (Friedrich Hayek 1945; Soviet command planning culminating in 1989), and indefinite rent-seeking copyright/platform enclosures defeating finite-term public-domain return (Statute of Anne 1710, US Constitution Art. I Sec. 8 Cl. 8, US Copyright Act 1790 vs. 1998 CTEA) are walls of the exact same degenerate nullspace tunnel.
-  5. **Deep-time archival and sovereignty symmetry:** Consent and the right to be forgotten are absolute and strictly enforced (`H6`: zero extraction when `consent = False`). Symmetrically, permanent severance from durable open graphs yields permanent unrecoverable loss into ambient prior noise in deep time.
-- **What This Repository Does NOT Claim (Honest Scope Boundary):**
+- **Why (Stylized Cross-Scale Structural Analogy Across Five Contexts):**
+  1. **Household context:** A parent concealing or distorting facts about work collapses household decisions onto a false fiber inside $\ker(\Pi)$ in this model.
+  2. **Tribal and community context:** A sole keeper withholding an unrecorded truth from the community loses the subspace when that single carrier exits.
+  3. **Corporate and engineering context:** An engineer or autonomous silo withholding tacit know-how from the firm triggers irreversible tacit knowledge loss (documented by Michael Polanyi 1966, Hewlett-Packard CEO Lew Platt *"If HP knew what HP knows, we would be three times as profitable"*, Ikujiro Nonaka *Harvard Business Review* 1991, Morten Hansen / Nitin Nohria / Thomas Tierney HBR 1999, Dorothy Leonard & Walter Swap *Deep Smarts* HBR 2004, and David DeLong *Lost Knowledge* 2004).
+  4. **Civic, state, and economic context (Structural Analogy of Flat-Map Enclosures):** A legislator suppressing truth for a lobbyist, a centralized state command hierarchy suppressing distributed local signals (Friedrich Hayek 1945; Soviet command planning culminating in 1989), and indefinite rent-seeking copyright/platform enclosures defeating finite-term public-domain return (Statute of Anne 1710, US Constitution Art. I Sec. 8 Cl. 8, US Copyright Act 1790 vs. 1998 CTEA) exhibit a structurally analogous nullspace projection in this stylized model.
+  5. **Deep-time archival and sovereignty symmetry:** Consent and the right to be forgotten are absolute and strictly enforced (`H6`: zero extraction when `consent = False`). Symmetrically, permanent severance from durable open graphs yields unrecoverable loss into ambient prior noise in deep time.
+- **What This Repository Does NOT Claim (Honest Scope Boundary, `certifies_zero_unknowns: false`):**
   - **Does NOT argue against consent, privacy, or data sovereignty:** `H6` enforces `extracted_bits = 0` whenever `consent = False`. Preservation requires explicit consent; physics simply guarantees that unanchored severance is permanent once living carriers end.
   - **Does NOT claim every temporary confidentiality window causes collapse:** `H5` is an explicit negative control proving that short bounded leases (`5 yr`) paired with redundant cryptographic escrow and guaranteed public-domain release retain `99.91%` survival, and signals already spanned by public coordinates suffer near-zero (`4.30e-19`) reconstruction error.
-  - **Does NOT replace field econometrics or IRB-governed human-subjects trials:** Synthetic Monte Carlo checks (`H1`-`H5`) validate formal mathematical consistency and sensitivity boundaries; empirical claims rest on cited primary literature and pinned Atlas3DSS silicon/epigraphic vaults (`H6`), while field credit/policy identification remains governed by the UNLV / WOU Track 05 protocol.
+  - **Does NOT replace field econometrics or IRB-governed human-subjects trials:** All executable harness runs (`H1`-`H7`, including `H6`'s synthetic Gaussian zero-info check and `H7`'s synthetic Bernoulli audit simulation where `96.94%` precision and `98.01%` recall follow directly from hardcoded audit assumptions `0.15` attempt, `0.05` slip, `0.98` honest pass) validate formal mathematical consistency and parametric sensitivity boundaries. The four Atlas3DSS entries listed under `H6` are documented external reference citations (`external_anchors_verified_by_harness = false` offline) that must be verified independently in their companion repositories; field credit/policy identification remains governed by the UNLV / WOU Track 05 protocol.
 
 ---
 
@@ -49,8 +49,8 @@ Track 05 of [`Atlas3DSS/unlv-masters-thesis`](https://github.com/Atlas3DSS/unlv-
 | **H3** | Finite-Term Public Domain vs. Indefinite Rent-Seeking (`delta+gamma=0.045/yr`) | Main | Half-life `T* = 15.40 yr`; Survival at release: 14-yr `53.26%`, 28-yr `28.37%`, 95-yr CTEA `1.39%` (`98.61%` orphan loss) for `+0.304` creator PV | **PASS** |
 | **H4** | UNLV Track 05 Anti-Collapse Capital vs. Fat-Middle Tail Collapse (`G=25`) | Main | Flat-middle tail retention `0.0296%` vs. local custodied anchors `47.56%` (`1,608.14x` ratio) | **PASS** |
 | **H5** | Short Escrowed Lease (`5 yr`, 3-copy) & Public-Span Redundant Signals | **Negative Control** | Short 3-copy escrow survival `99.91%`; public-span reconstruction `MSE/Var = 4.30e-19` | **PASS** |
-| **H6** | Sovereignty Consent Gate & Symmetrical Deep-Time Erasure + 4 Atlas Vaults | Main | `consent=False -> 0` extracted bits; `0`-bit distortion `1.000000 * Var(S)`; `4/4` Atlas3DSS empirical anchors verified | **PASS** |
-| **H7** | Mirror-Twin Dual Tunnel Crossing (Bottom-Up Graft / Welfare Fraud / Forged Witnesses vs. Verified Ledgers) | Main (Dual) | Unverified claim precision collapses to `27.70%` (`72.30%` fraud) -> defensive Tunnel A cutoff drops honest recall to `0.0%`; verified local witness restores `96.94%` precision (`+69.24 pp`) and `98.01%` honest recall | **PASS** |
+| **H6** | Sovereignty Consent Gate & Symmetrical Deep-Time Erasure + 4 Cited Atlas Vaults | Main | `consent=False -> 0` extracted bits; `0`-bit distortion `1.000000 * Var(S)`; `4` external Atlas3DSS reference anchors cited (`external_anchors_verified_by_harness = false` offline) | **PASS** |
+| **H7** | Mirror-Twin Dual Tunnel Crossing (Synthetic Bernoulli Audit Model) | Main (Dual, Synthetic) | Unverified claim precision collapses to `27.70%` (`72.30%` fraud) -> defensive Tunnel A cutoff drops honest recall to `0.0%`; verified witness gate yields `96.94%` precision (`+69.24 pp`) and `98.01%` honest recall under hardcoded Bernoulli audit parameters (`0.15` attempt, `0.05` slip, `0.98` honest pass) | **PASS** |
 
 ---
 
@@ -62,17 +62,20 @@ Track 05 of [`Atlas3DSS/unlv-masters-thesis`](https://github.com/Atlas3DSS/unlv-
 - **Runtime:** Python `>= 3.10` (tested on Python `3.12`), `< 128 MB` RAM, zero GPU required.
 - **Dependencies:** Only `numpy>=1.26.0,<3.0.0`, declared in [`pyproject.toml`](pyproject.toml) and [`requirements.txt`](requirements.txt).
 
-### Data Provenance & Known Limitations
+### Data Provenance & Known Limitations (`certifies_zero_unknowns: false`)
 
-- **Synthetic Simulation Inputs (`H1`-`H5`):** Generated strictly deterministically from `numpy.random.default_rng(seed)` (`seed = 20261220`) using Gaussian orthogonal subspaces (`H1`, `H5`, `H6`), exponential hazard attrition (`H2`, `H3`), and heavy-tailed Student-t (`df = 3`) local contexts (`H4`). Zero private records or scraped datasets are used.
-- **Empirical Anchors (`H6`):** Four pinned empirical measurements published in companion Atlas3DSS repositories:
+- **Synthetic Simulation Inputs (`H1`-`H7`):** Generated strictly deterministically from `numpy.random.default_rng(seed)` (`seed = 20261220`) using Gaussian orthogonal subspaces (`H1`, `H5`, `H6`), exponential hazard attrition (`H2`, `H3`), heavy-tailed Student-t (`df = 3`) local contexts (`H4`), and a hardcoded Bernoulli audit model (`H7`: `n_cases = 20,000`, `true_eligible = 0.20`, unverified fraud attempt `0.65`, verified deterred attempt `0.15`, audit false-negative slip `0.05`, honest pass `0.98`). Zero private records or scraped datasets are used.
+- **Documented External Reference Anchors (`H6` — Cited, Not Live-Verified Offline):** Four external measurements published in companion Atlas3DSS repositories are recorded as structured citations in `ATLAS_EMPIRICAL_ANCHORS` (`external_anchors_verified_by_harness = false` inside this offline harness; verify independently against the cited companion repos):
   1. `TRACK27_ETRUSCAN` ([`Atlas3DSS/ancient-script-and-voice-manifold-open-log`](https://github.com/Atlas3DSS/ancient-script-and-voice-manifold-open-log)): Zero living acoustic descendants; Lemnos Stele suffix alignment null `p = 0.554`.
   2. `TRACK03_LINEAR_A` ([`Atlas3DSS/ancient-script-and-voice-manifold-open-log`](https://github.com/Atlas3DSS/ancient-script-and-voice-manifold-open-log)): Unanchored symbol statistics hit `NOT_KNOWABLE_FROM_DISTRIBUTIONAL_MANIFOLD_ALONE`.
   3. `TRACK04_MANTEL_NULL` ([`Atlas3DSS/ancient-script-and-voice-manifold-open-log`](https://github.com/Atlas3DSS/ancient-script-and-voice-manifold-open-log)): Unaligned cross-architecture Mantel null `r_emb = -0.32027` (`p = 0.97403`).
   4. `ATLAS_EARS_V1_GREEK` ([`Atlas3DSS/atlas-microfiche-fleas`](https://github.com/Atlas3DSS/atlas-microfiche-fleas)): Held-out unseen Greek speech `PER = 0.6047` (`g = 0.6377`) without anchor vs. `PER = 0.3003` (`g = 0.8527`, `+0.2150` gain, `0.0` English drift) with a `13.52 KB` rank-1 `o_proj` anchor.
-- **Known Limitations:**
+- **Known Limitations (`certifies_zero_unknowns: false`):**
   - Decay rates in `H2` (`lambda = 0.15/yr`, `eta = 0.25/yr`) and `H3` (`delta = 0.02/yr`, `gamma = 0.025/yr`) are parametric baseline stress values, not universal physical constants; changing decay rates shifts the critical half-life `T* = ln(2)/(delta + gamma)` proportionally.
   - `H1` uses linear ridge estimators on Gaussian orthogonal subspaces; nonlinear estimators still obey the exact Data Processing Inequality ($I(S; f(Y)) \le I(S; Y) = 0$) whenever $S \perp Y$.
+  - `H7`'s passing `96.94%` precision and `98.01%` honest recall follow directly from its hardcoded Bernoulli audit parameters (`0.15` attempt, `0.05` slip, `0.98` honest pass) and do not constitute empirical welfare-program or municipal-graft measurements.
+  - `H6` does not inspect external repositories or verify remote checksums at runtime (`external_anchors_verified_by_harness = false`); the four Atlas3DSS anchors are documented external references only.
+  - Mapping household, tribal, corporate, civic, and archival institutions onto one information-theoretic projection is a stylized structural analogy whose real-world validity requires domain-specific empirical identification.
 
 ### Step-by-Step How to Install & Reproduce
 
@@ -83,7 +86,7 @@ python3 -m venv .venv && source .venv/bin/activate
 pip install -r requirements.txt
 pip install -e .
 
-# 1. Re-run the full H1-H6 falsifier deterministically
+# 1. Re-run the full H1-H7 falsifier deterministically
 python3 -B -m bullshit_tunnel --seed 20261220
 
 # 2. Verify all unit tests, exact sealed-evidence parity, and zero leaks

@@ -1,6 +1,6 @@
-"""Deterministic falsifier for the Enclosure Nullspace Tunnel axiom.
+"""Deterministic falsifier for the Enclosure Nullspace Tunnel stylized model.
 
-Implements six pre-registered, executable, falsifiable hypotheses (H1-H6)
+Implements seven pre-registered, executable, falsifiable hypotheses (H1-H7)
 grounded in Cover & Thomas (Data Processing Inequality), Shannon
 rate-distortion theory, Fano's inequality, Frankfurt (2005) on speech
 detached from truth conditions, Hayek (1945) on distributed knowledge,
@@ -49,7 +49,7 @@ class HypothesisResult:
     """Structured outcome of a single pre-registered falsification test.
 
     Attributes:
-        hypothesis_id: Identifier H1 through H6.
+        hypothesis_id: Identifier H1 through H7.
         title: Concise descriptive name of the hypothesis.
         kill_criterion: Explicit condition under which the hypothesis dies.
         passed: True if the hypothesis survived its kill criterion.
@@ -517,16 +517,19 @@ def test_h6_sovereignty_symmetry_and_atlas_empirical_anchors(
     """Test H6: Consent enforcement paired with symmetrical deep-time erasure.
 
     Verifies that (1) refusal / right-to-be-forgotten enforces strictly zero
-    extracted bits (zero unilateral extraction), (2) zero anchored bits
-    mechanically fixes reconstruction error at unconditional prior variance
-    D(0) = Var(S), and (3) all four Atlas3DSS empirical anchors match pinned
-    observations.
+    extracted bits (zero unilateral extraction) and (2) zero anchored bits
+    mechanically fixes reconstruction error on a synthetic Gaussian signal at
+    unconditional prior variance D(0) = Var(S). Also records four documented
+    external Atlas3DSS reference citations (NOT live-verified against external
+    repositories inside this offline harness; independent verification requires
+    inspecting the cited companion repositories).
 
     Args:
         seed: Deterministic random seed.
 
     Returns:
-        HypothesisResult recording consent gate and empirical anchor parity.
+        HypothesisResult recording consent gate, 0-bit distortion, and
+        external reference citation metadata.
     """
     rng = np.random.default_rng(seed + 5)
     signal = rng.standard_normal((1000, 6))
@@ -539,11 +542,7 @@ def test_h6_sovereignty_symmetry_and_atlas_empirical_anchors(
     best_zero_info_mse = float(np.mean((signal - 0.0) ** 2))
     distortion_ratio = best_zero_info_mse / prior_var
 
-    passed = (
-        extracted_bits == 0
-        and abs(distortion_ratio - 1.0) < 1e-12
-        and len(ATLAS_EMPIRICAL_ANCHORS) == 4
-    )
+    passed = extracted_bits == 0 and abs(distortion_ratio - 1.0) < 1e-12
 
     return HypothesisResult(
         hypothesis_id="H6",
@@ -560,7 +559,8 @@ def test_h6_sovereignty_symmetry_and_atlas_empirical_anchors(
             "consent_flag": consent,
             "extracted_bits_without_consent": extracted_bits,
             "zero_info_distortion_over_var_S": round(distortion_ratio, 6),
-            "empirical_anchors_count": len(ATLAS_EMPIRICAL_ANCHORS),
+            "external_reference_anchors_cited": len(ATLAS_EMPIRICAL_ANCHORS),
+            "external_anchors_verified_by_harness": False,
         },
     )
 
@@ -568,15 +568,13 @@ def test_h6_sovereignty_symmetry_and_atlas_empirical_anchors(
 def test_h7_dual_tunnel_crossing_bottom_up_graft(
     seed: int,
 ) -> HypothesisResult:
-    """Test H7: Mirror-twin Tunnel B (bottom-up forged witness / graft).
+    """Test H7: Synthetic Bernoulli model of Mirror-Twin Tunnel B (bottom-up graft).
 
-    Models the exact dual of Tunnel A (top-down flattening): when local actors
-    submit unverified bottom-up claims (welfare fraud, municipal graft,
-    phantom billing, fabricated counterexamples / 'false-false' noise) into a
-    zero-audit flat-map channel, channel precision collapses (Goodhart 1975;
-    Campbell 1979), triggering defensive top-down cutoff (Tunnel A hardening)
-    that destroys recall for honest local actors. Introducing bounded local
-    verification restores both precision and honest recall simultaneously.
+    Models the stylized dual of Tunnel A (top-down flattening) under synthetic
+    Bernoulli audit assumptions (true_eligible=0.20; unverified fraud attempt=0.65;
+    verified deterred fraud attempt=0.15, audit slip=0.05, honest pass=0.98).
+    Passing precision (~96.94%) and recall (~98.01%) are direct algebraic/Monte
+    Carlo consequences of these assumed audit rates, not empirical field data.
 
     Args:
         seed: Deterministic random seed.
@@ -633,8 +631,13 @@ def test_h7_dual_tunnel_crossing_bottom_up_graft(
         passed=passed,
         is_negative_control=False,
         metrics={
+            "simulation_type": "synthetic_bernoulli_audit_model",
             "n_cases": n_cases,
             "true_eligible_rate": 0.20,
+            "assumed_unverified_fraud_attempt_rate": 0.65,
+            "assumed_verified_deterred_attempt_rate": 0.15,
+            "assumed_verified_audit_slip_rate": 0.05,
+            "assumed_verified_honest_pass_rate": 0.98,
             "unverified_channel_precision": round(prec_unv, 6),
             "unverified_fraud_share": round(1.0 - prec_unv, 6),
             "tunnel_a_defensive_cutoff_honest_recall": (
@@ -699,8 +702,8 @@ def main(argv: list[str] | None = None) -> int:
     """
     parser = argparse.ArgumentParser(
         description=(
-            "Run deterministic H1-H6 falsifiable tests for the Enclosure "
-            "Nullspace Tunnel ('Bullshit Tunnel') axiom."
+            "Run deterministic H1-H7 falsifiable tests for the Enclosure "
+            "Nullspace Tunnel ('Bullshit Tunnel') stylized model."
         )
     )
     parser.add_argument(

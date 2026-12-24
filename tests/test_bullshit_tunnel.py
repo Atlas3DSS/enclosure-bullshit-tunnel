@@ -1,7 +1,7 @@
 """Unit tests for the Enclosure Nullspace Tunnel ('Bullshit Tunnel') suite.
 
-Verifies deterministic reproducibility, all six pre-registered falsifiable
-hypotheses (H1-H6), negative-control calibration, zero private path leaks,
+Verifies deterministic reproducibility, all seven pre-registered falsifiable
+hypotheses (H1-H7), negative-control calibration, zero private path leaks,
 and SHA256SUMS.txt integrity.
 """
 
@@ -41,13 +41,19 @@ class TestEnclosureBullshitTunnel(unittest.TestCase):
         )
 
     def test_03_sovereignty_consent_zero_extraction_invariant(self) -> None:
-        """Confirm H6 enforces zero extraction when consent is False."""
+        """Confirm H6 enforces zero extraction and discloses offline anchor status."""
         rep = run_all_hypotheses(seed=20261220)
         h6 = [h for h in rep["hypotheses"] if h["hypothesis_id"] == "H6"][0]
         self.assertTrue(h6["passed"])
         self.assertEqual(h6["metrics"]["extracted_bits_without_consent"], 0)
         self.assertAlmostEqual(
             h6["metrics"]["zero_info_distortion_over_var_S"], 1.0, places=6
+        )
+        self.assertEqual(h6["metrics"]["external_reference_anchors_cited"], 4)
+        self.assertFalse(h6["metrics"]["external_anchors_verified_by_harness"])
+        h7 = [h for h in rep["hypotheses"] if h["hypothesis_id"] == "H7"][0]
+        self.assertEqual(
+            h7["metrics"]["simulation_type"], "synthetic_bernoulli_audit_model"
         )
 
     def test_04_sealed_evidence_matches_live_run(self) -> None:

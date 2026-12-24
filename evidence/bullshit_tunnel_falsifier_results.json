@@ -117,7 +117,8 @@
         "consent_flag": false,
         "extracted_bits_without_consent": 0,
         "zero_info_distortion_over_var_S": 1.0,
-        "empirical_anchors_count": 4
+        "external_reference_anchors_cited": 4,
+        "external_anchors_verified_by_harness": false
       }
     },
     {
@@ -127,8 +128,13 @@
       "passed": true,
       "is_negative_control": false,
       "metrics": {
+        "simulation_type": "synthetic_bernoulli_audit_model",
         "n_cases": 20000,
         "true_eligible_rate": 0.2,
+        "assumed_unverified_fraud_attempt_rate": 0.65,
+        "assumed_verified_deterred_attempt_rate": 0.15,
+        "assumed_verified_audit_slip_rate": 0.05,
+        "assumed_verified_honest_pass_rate": 0.98,
         "unverified_channel_precision": 0.277019,
         "unverified_fraud_share": 0.722981,
         "tunnel_a_defensive_cutoff_honest_recall": 0.0,

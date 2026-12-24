@@ -5,7 +5,7 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "enclosure-bullshit-tunnel"
 version = "0.1.0"
-description = "Scale-invariant information-theoretic falsifier for enclosures, tacit knowledge erasure, and effective capitalism (tied to UNLV Track 05 Microeconomics)."
+description = "Stylized information-theoretic falsifier and structural model for enclosures, tacit knowledge erasure, and effective capitalism (tied to UNLV Track 05 Microeconomics)."
 readme = "README.md"
 requires-python = ">=3.10"
 license = {file = "LICENSE"}
