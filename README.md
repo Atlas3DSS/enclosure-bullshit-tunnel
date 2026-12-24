@@ -17,7 +17,7 @@ SPDX-License-Identifier: LicenseRef-Apache-2.0-WITH-MITNC-1.0
 - **What:** An executable, zero-GPU Python falsification harness (`bullshit_tunnel`) implementing **seven pre-registered, falsifiable synthetic hypotheses (`H1`-`H7`)** with explicit kill criteria, an honest negative control (`H5`), and a `156`-line zero-axiom Lean 4 formalization (`lean/EnclosureTunnel.lean`). It implements a **stylized local information-theoretic model** covering two mirror-twin failure modes (used as a structural analogy across institutional contexts, not a proven universal physical or sociological law):
   - **Tunnel A (Top-Down Flattening / Enclosure):** Hiding, distorting, or severing an orthogonal ground-truth subspace $S$ from above collapses distinct realities into one nullspace fiber $y + \ker(\Pi)$ ($I(S; Z) \le I(S; Y) = 0$; Harry Frankfurt 2005 *On Bullshit*).
   - **Tunnel B (Mirror Twin - Bottom-Up Forged Witness / Local Graft / Welfare Fraud / "False-False"):** Injecting unverified, ungrounded local claims from below decouples reported witnesses from true local state ($I(S_{\text{true}}; \tilde{W}) = 0$; Goodhart 1975, Campbell 1979). The two tunnels cross in the "fat middle": unverified flat-map centers invite local graft/fraud, and bottom-up fraud destroys signal-to-noise until the center responds with blunt top-down cutoffs that crush honest locals too. Only a **verified local witness** breaks both tunnels simultaneously.
-- **Where:** Runs 100% offline on any standard CPU in `< 0.5 seconds` using only Python `>= 3.10` and `numpy`. Sealed deterministic evidence lives in [`evidence/bullshit_tunnel_falsifier_results.json`](evidence/bullshit_tunnel_falsifier_results.json) and is cryptographically verified by [`SHA256SUMS.txt`](SHA256SUMS.txt).
+- **Where:** Runs 100% offline on any standard CPU in `< 0.5 seconds` using only Python `>= 3.10` and `numpy`. Sealed deterministic evidence lives in [`evidence/bullshit_tunnel_falsifier_results.json`](evidence/bullshit_tunnel_falsifier_results.json), the frozen held-out microfinance pre-registration lives in [`evidence/PREREG_HELD_OUT_MICROFINANCE_DUAL_TUNNEL_01.json`](evidence/PREREG_HELD_OUT_MICROFINANCE_DUAL_TUNNEL_01.json), and all 12 hashed files (13 tracked total) are cryptographically verified by [`SHA256SUMS.txt`](SHA256SUMS.txt).
 - **When:** Pre-registered, executed, and sealed `2026-12-20` (`seed = 20261220`).
 - **Why (Stylized Cross-Scale Structural Analogy Across Five Contexts):**
   1. **Household context:** A parent concealing or distorting facts about work collapses household decisions onto a false fiber inside $\ker(\Pi)$ in this model.
@@ -51,6 +51,12 @@ Track 05 of [`Atlas3DSS/unlv-masters-thesis`](https://github.com/Atlas3DSS/unlv-
 | **H5** | Short Escrowed Lease (`5 yr`, 3-copy) & Public-Span Redundant Signals | **Negative Control** | Short 3-copy escrow survival `99.91%`; public-span reconstruction `MSE/Var = 4.30e-19` | **PASS** |
 | **H6** | Sovereignty Consent Gate & Symmetrical Deep-Time Erasure + 4 Cited Atlas Vaults | Main | `consent=False -> 0` extracted bits; `0`-bit distortion `1.000000 * Var(S)`; `4` external Atlas3DSS reference anchors cited (`external_anchors_verified_by_harness = false` offline) | **PASS** |
 | **H7** | Mirror-Twin Dual Tunnel Crossing (Synthetic Bernoulli Audit Model) | Main (Dual, Synthetic) | Unverified claim precision collapses to `27.70%` (`72.30%` fraud) -> defensive Tunnel A cutoff drops honest recall to `0.0%`; verified witness gate yields `96.94%` precision (`+69.24 pp`) and `98.01%` honest recall under hardcoded Bernoulli audit parameters (`0.15` attempt, `0.05` slip, `0.98` honest pass) | **PASS** |
+
+---
+
+### Pre-Registered Held-Out Microfinance Predictions (`FROZEN_BEFORE_DATA_FETCH`)
+
+Committed prior to data fetch (`6ef9695`, frozen `2026-12-20T18:28:00Z`), [`evidence/PREREG_HELD_OUT_MICROFINANCE_DUAL_TUNNEL_01.json`](evidence/PREREG_HELD_OUT_MICROFINANCE_DUAL_TUNNEL_01.json) (`SHA-256: c90a65a801249c1da339ebcafc202b4977feec6680aaed70fb01fc975091eea6`, `certifies_zero_unknowns: false`) locks four out-of-sample predictions (`MF-P1`..`MF-P4`) with explicit kill criteria and explicitly excludes Karlan & Zinman (2009), Herzenstein, Sonenshein & Dholakia (2011), and Meager (2019) from held-out scoring. These held-out datasets have not been fetched or scored yet.
 
 ---
 
