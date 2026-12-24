@@ -1,0 +1,166 @@
+{
+  "schema": "atlas_phase2_substrate_decomposition/v1",
+  "certifies_zero_unknowns": false,
+  "repo": "enclosure-bullshit-tunnel",
+  "t1_commit_sha": "d2f6735213ec2b371d620bc9ef9892570a7a1ed5",
+  "status": "ALREADY_MINIMAL_ATOMIC",
+  "already_minimal_atomic_evidence": {
+    "reason": "Repository is already at its minimal atomic floor: machine-checked zero-axiom Lean 4 proof (T0), 0444 sealed deterministic evidence/prereg JSONs (T0), and a 0.098s CPU-only NumPy/stdlib falsifier (T2) with 0 duplicate AST functions, 0 GPU, and 0 neural layers (T3=none). Replacing NumPy PCG64/linalg in falsifier.py would break test_04_sealed_evidence_matches_live_run exact parity against the immutable 0444 file evidence/bullshit_tunnel_falsifier_results.json.",
+    "full_unittest_wall_s": 0.098,
+    "tests_passed": 5,
+    "tests_total": 5,
+    "ast_dup_funcs": 0,
+    "crap_scan_fail_count": 0,
+    "crap_scan_warn_count": 0,
+    "runtime_dependencies": [
+      "numpy>=1.26.0,<3.0.0"
+    ]
+  },
+  "measurement_host": {
+    "cpu": "AMD Ryzen 9 5900XT 16-Core Processor",
+    "runtime": "CPython 3.12 + NumPy (CPU-only, 0 GPU)"
+  },
+  "sealed_0444_files_untouched": [
+    "evidence/PREREG_HELD_OUT_MICROFINANCE_DUAL_TUNNEL_01.json",
+    "evidence/bullshit_tunnel_falsifier_results.json"
+  ],
+  "summary": {
+    "tier_distribution": {
+      "T0_VL_EXACT": [
+        "lean/EnclosureTunnel.lean (156 LOC, 8 theorems + concrete witness, 0 axioms, 0 sorry)",
+        "bullshit_tunnel/falsifier.py::EmpiricalAnchor",
+        "bullshit_tunnel/falsifier.py::HypothesisResult",
+        "bullshit_tunnel/falsifier.py::ATLAS_EMPIRICAL_ANCHORS",
+        "bullshit_tunnel/falsifier.py::test_h3_finite_term_vs_indefinite_rent_seeking",
+        "evidence/PREREG_HELD_OUT_MICROFINANCE_DUAL_TUNNEL_01.json",
+        "evidence/bullshit_tunnel_falsifier_results.json",
+        "SHA256SUMS.txt"
+      ],
+      "T1_NGRAM_LUT": [],
+      "T2_LOW_LEVEL_KERNEL": [
+        "bullshit_tunnel/falsifier.py::_ridge_mse",
+        "bullshit_tunnel/falsifier.py::test_h1_nullspace_tunnel_convergence",
+        "bullshit_tunnel/falsifier.py::test_h2_scale_invariant_tacit_attrition",
+        "bullshit_tunnel/falsifier.py::test_h4_fat_middle_tail_collapse_unlv_track05",
+        "bullshit_tunnel/falsifier.py::test_h5_honest_negative_control_bounded_exclusivity",
+        "bullshit_tunnel/falsifier.py::test_h6_sovereignty_symmetry_and_atlas_empirical_anchors",
+        "bullshit_tunnel/falsifier.py::test_h7_dual_tunnel_crossing_bottom_up_graft",
+        "bullshit_tunnel/falsifier.py::run_all_hypotheses",
+        "bullshit_tunnel/falsifier.py::main",
+        "bullshit_tunnel/__main__.py"
+      ],
+      "T3_MINIMAL_NEURAL_RESIDUAL": []
+    },
+    "neural_residual_toggle_off_parity": "0.0 (zero T3 neural code in repository)"
+  },
+  "modules": [
+    {
+      "module": "lean/EnclosureTunnel.lean",
+      "tier": "T0_VL_EXACT",
+      "functions": [
+        {
+          "name": "NonInjective / lossy_projection_not_invertible / post_processing_preserves_fiber_collision / top_down_rule_cannot_decide_collapsed_fiber / bottom_up_witness_refutes_universal / top_down_bottom_up_asymmetry / consentGate / consent_gate_symmetry / concrete_flat_map_witness / unverified_bottom_up_claim_unsound / verified_witness_breaks_both_tunnels",
+          "tier": "T0_VL_EXACT",
+          "cost": "Constructive zero-axiom Lean 4 kernel check (0 VRAM, 0 FLOPs)",
+          "kill_predicate": "Falsified if Lean compiler reports any error, sorryAx, or non-empty axiom list."
+        }
+      ]
+    },
+    {
+      "module": "bullshit_tunnel/__init__.py",
+      "tier": "T0_VL_EXACT",
+      "functions": [],
+      "notes": "Static public re-export manifest."
+    },
+    {
+      "module": "bullshit_tunnel/__main__.py",
+      "tier": "T2_LOW_LEVEL_KERNEL",
+      "functions": [],
+      "notes": "6-line python -m entrypoint delegating to falsifier.main."
+    },
+    {
+      "module": "bullshit_tunnel/falsifier.py",
+      "tier": "T2_LOW_LEVEL_KERNEL",
+      "functions": [
+        {
+          "name": "EmpiricalAnchor / HypothesisResult / ATLAS_EMPIRICAL_ANCHORS",
+          "tier": "T0_VL_EXACT",
+          "cost": "Immutable dataclasses and 4-entry reference table",
+          "kill_predicate": "Falsified if any citation diverges from sealed evidence JSON."
+        },
+        {
+          "name": "_ridge_mse",
+          "tier": "T2_LOW_LEVEL_KERNEL",
+          "cost": "Closed-form NumPy linear solve (d_obs <= 24)",
+          "kill_predicate": "Falsified if MSE diverges from sealed evidence."
+        },
+        {
+          "name": "test_h1_nullspace_tunnel_convergence",
+          "tier": "T2_LOW_LEVEL_KERNEL",
+          "cost": "Deterministic PCG64 Gaussian ridge simulation",
+          "kill_predicate": "Closed MSE/Var(S) < 0.95, spread >= 0.03, or open >= 0.15."
+        },
+        {
+          "name": "test_h2_scale_invariant_tacit_attrition",
+          "tier": "T2_LOW_LEVEL_KERNEL",
+          "cost": "Deterministic 5000-trial discrete survival simulation",
+          "kill_predicate": "Closed 25-yr survival >= 0.15 or open gain <= 0.50."
+        },
+        {
+          "name": "test_h3_finite_term_vs_indefinite_rent_seeking",
+          "tier": "T0_VL_EXACT",
+          "cost": "Closed-form exponential decay / PV arithmetic (pure stdlib math)",
+          "kill_predicate": "95-yr survival >= 0.05 or 14-yr survival <= 0.50."
+        },
+        {
+          "name": "test_h4_fat_middle_tail_collapse_unlv_track05",
+          "tier": "T2_LOW_LEVEL_KERNEL",
+          "cost": "25-generation Student-t variance decay simulation",
+          "kill_predicate": "Flat-middle tail retention >= 0.01 or anchored retention <= 0.35."
+        },
+        {
+          "name": "test_h5_honest_negative_control_bounded_exclusivity",
+          "tier": "T2_LOW_LEVEL_KERNEL",
+          "cost": "Negative control: closed-form 3-copy escrow + public-span ridge check",
+          "kill_predicate": "5-yr escrow survival <= 0.99 or public-span MSE/Var >= 1e-6."
+        },
+        {
+          "name": "test_h6_sovereignty_symmetry_and_atlas_empirical_anchors",
+          "tier": "T2_LOW_LEVEL_KERNEL",
+          "cost": "Consent=False 0-bit extraction invariant + D(0)=Var(S) check",
+          "kill_predicate": "extracted_bits > 0 when consent=False or distortion_ratio != 1.0."
+        },
+        {
+          "name": "test_h7_dual_tunnel_crossing_bottom_up_graft",
+          "tier": "T2_LOW_LEVEL_KERNEL",
+          "cost": "20,000-case synthetic Bernoulli audit simulation",
+          "kill_predicate": "Unverified precision >= 0.35 or verified precision <= 0.94 / recall <= 0.95."
+        },
+        {
+          "name": "run_all_hypotheses",
+          "tier": "T2_LOW_LEVEL_KERNEL",
+          "cost": "Orchestrates H1-H7 deterministically (< 0.1s total)",
+          "kill_predicate": "Output dict differs from 0444 sealed evidence/bullshit_tunnel_falsifier_results.json."
+        },
+        {
+          "name": "main",
+          "tier": "T2_LOW_LEVEL_KERNEL",
+          "cost": "Stdlib argparse CLI",
+          "kill_predicate": "Returns non-zero when H1-H7 pass."
+        }
+      ]
+    },
+    {
+      "module": "tests/test_bullshit_tunnel.py",
+      "tier": "T0_VL_EXACT",
+      "functions": [
+        {
+          "name": "TestEnclosureBullshitTunnel.test_01..test_05",
+          "tier": "T0_VL_EXACT",
+          "cost": "5 deterministic tests verifying H1-H7, sealed evidence equality, zero path leaks, and SHA256SUMS.txt",
+          "kill_predicate": "Any assertion failure or SHA-256 mismatch."
+        }
+      ]
+    }
+  ]
+}
